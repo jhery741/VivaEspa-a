@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gamin</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#0b0b0b;
+    color:white;
+}
+
+/* MENU */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo{
+    font-size:28px;
+    font-style:italic;
+}
+
+nav a{
+    color:white;
+    margin-left:40px;
+    text-decoration:none;
+    font-size:16px;
+}
+
+nav a:hover{
+    color:#00ffcc;
+}
+
+/* CONTENEDOR DE JUEGOS */
+
+.juegos{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:40px;
+    padding:40px 80px;
+}
+
+.juegos img{
+    width:100%;
+    border-radius:6px;
+    transition:transform 0.3s;
+}
+
+.juegos img:hover{
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Gamin</div>
+
+<nav>
+<a href="#">juegos disponibles</a>
+<a href="#">contactos</a>
+</nav>
+
+</header>
+
+<section class="juegos">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ_b8Gl7wvij2DedGuD2s63mJxZemhy1qRSg&s" alt="Left 4 Dead">
+
+<img src="https://cdn1.epicgames.com/offer/fn/FNBR_39-00_C7S1_EGS_Launcher_DarkVoyager_FN_Blade_2560x1440_2560x1440-5ec6c25a339c465fa7312d92abfedeb8" alt="Fortnite">
+
+<img src="https://fotografias-neox.atresmedia.com/clipping/cmsimages02/2020/05/22/D9B98929-7223-4CA5-8A44-240E1A335584/98.jpg?crop=1280,720,x0,y0&width=1900&height=1069&optimize=high&format=webply" alt="GTA V">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNw-QkC_wSJQ0pidfjuiNcYZ41xeR1oLyvA&s" alt="Dota 2">
+
+</section>
+
+</body>
+</html>
